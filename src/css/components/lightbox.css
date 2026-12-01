@@ -20,3 +20,7 @@ img[data-full-img] {
   max-height: 90vh;
   object-fit: contain;
 }
+
+dialog#lightbox::backdrop {
+  background: rgb(0 0 0 / 80%);
+}
