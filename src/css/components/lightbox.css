@@ -1,3 +1,22 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+  max-width: 90vw;
+  max-height: 90vh;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+#lightbox img {
+  display: block;
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
+}
