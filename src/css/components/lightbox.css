@@ -38,7 +38,7 @@ img[data-full-img] {
 
 dialog#lightbox::backdrop {
   animation: lightbox-backdrop 3s;
-  background: rgb(0 0 0 / 80%);
+  background: rgb(139 69 19 / 80%);
 }
 
 @keyframes lightbox-backdrop {
