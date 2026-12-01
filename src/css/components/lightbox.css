@@ -14,6 +14,16 @@ img[data-full-img] {
   background: transparent;
 }
 
+#lightbox[open] {
+  animation: lightbox-open 600ms;
+}
+
+@keyframes lightbox-open {
+  from {
+    transform: scale(0.1);
+  }
+}
+
 #lightbox img {
   display: block;
   max-width: 90vw;
@@ -22,5 +32,12 @@ img[data-full-img] {
 }
 
 dialog#lightbox::backdrop {
+  animation: lightbox-backdrop 3s;
   background: rgb(0 0 0 / 80%);
+}
+
+@keyframes lightbox-backdrop {
+  from {
+    opacity: 0;
+  }
 }
