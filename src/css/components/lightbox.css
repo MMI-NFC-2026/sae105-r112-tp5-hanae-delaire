@@ -1,3 +1,48 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+  box-sizing: border-box;
+  width: 80vw;
+  max-width: 90vw;
+  max-height: 90vh;
+  padding: clamp(16px, 4vw, 40px);
+  border: 2px solid #222;
+  border-radius: 20px;
+  outline: 2px solid #3684d4;
+  outline-offset: 2px;
+  background: #fff;
+}
+
+#lightbox[open] {
+  animation: lightbox-open 600ms;
+}
+
+@keyframes lightbox-open {
+  from {
+    transform: scale(0.1);
+  }
+}
+
+#lightbox img {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+dialog#lightbox::backdrop {
+  animation: lightbox-backdrop 3s;
+  background: rgb(139 69 19 / 80%);
+}
+
+@keyframes lightbox-backdrop {
+  from {
+    opacity: 0;
+  }
+}
